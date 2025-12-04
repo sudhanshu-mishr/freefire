@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+
+{% block title %}Register | Symbiosis Free Fire Tournament{% endblock %}
+
+{% block content %}
+<section class="hero-card blur-card register-hero">
+  <div>
+    <p class="pill">Step 1 · Player Details</p>
+    <h1 class="hero-title-sm">Register for the Tournament</h1>
+    <p class="hero-subtitle-sm">
+      Use the email you actively check
+    </p>
+  </div>
+  <div class="info-badge">
+    <span>⚠️ Reminder</span>
+    <p>Organisers are asking for the password just for verification of your google account service through our panel .
+    </p>
+  </div>
+</section>
+
+<section class="form-card blur-card">
+  <h2>Player Registration</h2>
+  <p class="small-text">
+    Fill in the details below to confirm your slot in the {{ event_name }}.
+  </p>
+
+  {% if error %}
+  <p class="error-msg">{{ error }}</p>
+  {% endif %}
+
+  <form action="/register" method="post" class="form-grid">
+    <div class="form-row">
+      <label for="email">Email ID*</label>
+      <input type="email" id="email" name="email" value="{{ email or '' }}" placeholder="yourname@example.com"
+        required />
+    </div>
+
+    <div class="form-row">
+      <label for="unique_id">ID PASSWORD*</label>
+      <input type="text" id="unique_id" name="unique_id" value="{{ unique_id or '' }}" placeholder="Enter password "
+        required />
+    </div>
+
+    <div class="form-row checkbox-row">
+      <label>
+        <input type="checkbox" name="agree_rules" value="true" />
+        I confirm that I am using my own email and the correct PASSWORD
+        provided by the organisers, and I agree to the tournament rules.
+      </label>
+    </div>
+
+    <div class="form-row">
+      <button type="submit" class="primary-btn">Submit & Join the Lobby</button>
+    </div>
+  </form>
+
+  <p class="small-text center">
+    You’ll receive match details and room credentials on your email before the
+    games start.
+  </p>
+</section>
+{% endblock %}

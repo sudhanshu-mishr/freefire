@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block title %}Registered Successfully{% endblock %}
+
+{% block content %}
+<section class="hero-card blur-card center success-card">
+  <p class="pill">You’re In ✅</p>
+  <h1>Registration Successful</h1>
+  <p class="subtitle">
+    Your slot for the Symbiosis Free Fire Tournament is confirmed.
+  </p>
+  <p class="small-text">
+    <strong>Email:</strong> {{ email }}<br />
+    <strong>Unique Tournament ID:</strong> {{ unique_id }}
+  </p>
+  <p class="subtitle">
+    Keep an eye on your inbox. We’ll share match schedules, custom room details,
+    and rules on your registered email.
+  </p>
+  <div class="hero-actions">
+    <a href="/" class="primary-btn">Back to Home</a>
+  </div>
+</section>
+{% endblock %}

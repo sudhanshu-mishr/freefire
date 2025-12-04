@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+
+{% block title %}Home | Symbiosis Free Fire Tournament{% endblock %}
+
+{% block content %}
+<section class="hero hero-split blur-card">
+  <div class="hero-left">
+    <p class="pill">🎮 Official College Esports · Free Fire</p>
+    <h1 class="hero-title">
+      Drop in. Squad up.<br />
+      <span class="accent">Win ₹50,000.</span>
+    </h1>
+    <p class="hero-subtitle">
+      {{ event_name }} brings the biggest campus Battle Royale this season.
+      Register now, compete from home, and aim for the top of the leaderboard.
+    </p>
+
+    <div class="hero-stats">
+      <div class="stat">
+        <span class="stat-label">Mode</span>
+        <span class="stat-value">Online · Custom Rooms</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Prize Pool</span>
+        <span class="stat-value">{{ prize_pool }}</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Eligibility</span>
+        <span class="stat-value">College Students Only</span>
+      </div>
+    </div>
+
+    <div class="hero-actions">
+      <a href="/register" class="primary-btn primary-btn-lg">
+        ⚡ Let’s Go Register
+      </a>
+      <span class="helper-text">Takes less than 1 minute.</span>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="glow-card">
+      <p class="glow-title">Tournament Highlights</p>
+      <ul class="glow-list">
+        <li>🏆 Knockout format with finals streamed online</li>
+        <li>💰 Cash prizes + certificates for top squads</li>
+        <li>🛡️ Strict fair play & anti-cheat rules</li>
+        <li>📧 Room IDs & passwords shared via email</li>
+      </ul>
+      <p class="glow-footer">
+        Ready? Click <strong>“Let’s Go Register”</strong> to lock in your slot.
+      </p>
+    </div>
+  </div>
+</section>
+{% endblock %}
